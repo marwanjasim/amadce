@@ -1,0 +1,8 @@
+kafka-python
+pandas
+torch
+flask
+streamlit
+networkx
+pyyaml
+requests
